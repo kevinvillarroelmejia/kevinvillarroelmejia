@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <img src="./cards/graph-81995b44.svg" width="100%" alt="Gráfica de contribuciones del último año" />
+  <img src="./cards/graph-6cd48da9.svg" width="100%" alt="Gráfica de contribuciones del último año" />
 </p>
 
 <p align="center">
-  <img src="./cards/htop-c929c272.svg" width="100%" alt="Panel htop: contribuciones por mes, racha actual, mejor racha y repos destacados" />
+  <img src="./cards/htop-e2984f03.svg" width="100%" alt="Panel htop: contribuciones por mes, racha actual, mejor racha y repos destacados" />
 </p>
 
 <p align="center">
